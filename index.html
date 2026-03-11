@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dynamic Student Grade Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Dynamic Student Grade Calculator</h2>
+
+    <input type="text" id="name" placeholder="Enter Student Name"><br>
+
+    <h3>Subjects</h3>
+    <div id="subject-container">
+        <!-- Subject fields dynamically added -->
+    </div>
+
+    <button onclick="addSubjectField()">+ Add Subject</button>
+    <button onclick="calculateGrade()">Calculate Result</button>
+    <button onclick="saveSubjects()">Save Subjects</button>
+    <button onclick="loadSubjects()">Load Saved Subjects</button>
+
+    <h3 id="result"></h3>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
